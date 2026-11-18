@@ -1043,3 +1043,12 @@ DOMAIN-SUFFIX,adashx.m.taobao.com
 # ---- local additions from TrafficStatistics.csv 2026-10-30 ----
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN,browser-intake-us5-datadoghq.com
+
+# ---- local additions from user request 2026-11-18: Apple update blocking ----
+DOMAIN-SUFFIX,gdmf.apple.com
+DOMAIN-SUFFIX,gdmf-ados.apple.com
+DOMAIN-SUFFIX,mesu.apple.com
+DOMAIN-SUFFIX,updates.cdn-apple.com
+DOMAIN-SUFFIX,updates-http.cdn-apple.com
+DOMAIN-SUFFIX,appldnld.apple.com
+DOMAIN-SUFFIX,gsra.apple.com
