@@ -263,3 +263,12 @@ DOMAIN-SUFFIX,fal.media
 # Stability AI 及其官网链接的 Stable Audio
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stableaudio.com
+
+# ---- local additions from requested Claude coverage 2026-11-19 ----
+# Shared third-party hosts: exact matches avoid expanding provider-wide routing.
+DOMAIN-SUFFIX,claude.app
+DOMAIN,us5.datadoghq.com
+DOMAIN,siftscience.com
+DOMAIN,fcmtoken.googleapis.com
+# Requested Google Cloud range; not exclusive to Claude. No DNS resolution forced.
+IP-CIDR,34.8.0.0/16,no-resolve
