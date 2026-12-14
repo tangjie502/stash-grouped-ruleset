@@ -272,3 +272,9 @@ DOMAIN,siftscience.com
 DOMAIN,fcmtoken.googleapis.com
 # Requested Google Cloud range; not exclusive to Claude. No DNS resolution forced.
 IP-CIDR,34.8.0.0/16,no-resolve
+
+# ---- local additions from ACL4SSR AI.list 2026-12-14 ----
+# Gemini and NotebookLM backends
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,notebooklm-pa.googleapis.com
